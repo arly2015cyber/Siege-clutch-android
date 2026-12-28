@@ -20,7 +20,7 @@ jobs:
         run: |
           mkdir android-project
           unzip -q siege_clutch_android_ci.zip -d android-project
-                - name: Fix Java version
+      - name: Fix Java version
         run: |
           sed -i 's/JavaVersion.VERSION_1_8/JavaVersion.VERSION_17/g' android-project/app/build.gradle
 
